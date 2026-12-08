@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "NeonOdds Forecast vs results, 1 November - 8 December 2026"
+type: dataset
+authors:
+  - name: "NeonOdds Research"
+version: "1"
+date-released: "2026-12-08"
+doi: "10.5281/zenodo.24986504"
+url: "https://neonodds.com/track-record"
+license: CC-BY-4.0
+keywords: [football, soccer, forecasting, calibration, Premier League, Championship]
